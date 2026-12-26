@@ -1,0 +1,7 @@
+:HL["/_next/static/chunks/1lvre7ts3hzfq.css","style"]
+:HL["/_next/static/media/ded494f396ddea9f-s.p.3j3x29wbycqkn.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/0dwb377_w1oiy.css","style"]
+:HL["/_next/static/media/jacob-portrait.43s0cdsdm1sja.jpg","image"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"about","h":96,"c":"$Q2"}]]
+0:{"b":"LbytjBV6cYsXQVtC9hl02","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
